@@ -18,3 +18,5 @@ A contact displaces magnets embedded above a 2×2 Hall sensor array. The ESP32 s
 - Example sponge readings: 142 ADC counts at 60 g and 865 at 250 g. Those values illustrate a nonlinear transfer curve, not a universal counts-to-force conversion.
 - The unmounted silicone pad shifted during the 500 g trial. The result motivates a retaining fixture before heavier-load comparisons.
 - Output is relative indentation and estimated contact location. A calibrated load cell, repeatable fixturing and held-out contact tests are still needed for force/localization accuracy claims.
+
+[Download the original technical report](docs/tactile-sensing-technical-report.pdf).
