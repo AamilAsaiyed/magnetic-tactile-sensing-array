@@ -45,7 +45,7 @@ The sketches configure 12-bit readings and 11 dB attenuation. The software mappi
 ## Measured results and limitations
 
 - Sponge was more responsive to light loads; silicone showed greater baseline stability in the reported bench trials.
-- Example sponge readings: 142 ADC counts at 60 g and 865 at 250 g. Those values illustrate a nonlinear transfer curve, not a universal counts-to-force conversion.
+- Example sponge readings: 142 ADC counts at 60 g and 865 at 250 g. These are observations from this setup, not a fitted calibration curve or a conversion from counts to force.
 - The unmounted silicone pad shifted during the 500 g trial. The result motivates a retaining fixture before heavier-load comparisons.
 - Output is relative indentation and estimated contact location. A calibrated load cell, repeatable fixturing and held-out contact tests are still needed for force/localization accuracy claims.
 
